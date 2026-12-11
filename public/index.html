@@ -3,20 +3,67 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello World 网站</title>
+  <title>马杨 · 我的第一个 AI 开发的网站</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div class="card">
-    <h1>Hello World！我是【你的名字】，我的第一个AI开发的网站</h1>
-
-    <div class="time-box">
-      <div class="label">🕐 当前服务器时间</div>
-      <div class="value" id="serverTime">加载中…</div>
-    </div>
-
-    <div class="footer">由 Node.js 提供支持 · 时间每 5 秒自动刷新</div>
+  <!-- 背景装饰光斑 -->
+  <div class="bg-glow" aria-hidden="true">
+    <span class="glow g1"></span>
+    <span class="glow g2"></span>
+    <span class="glow g3"></span>
   </div>
+
+  <main class="card">
+    <header class="hero">
+      <div class="avatar" aria-hidden="true">🐱</div>
+      <p class="badge">Node.js · Express · Vercel</p>
+      <h1>Hello World！我是 <span class="name">马杨</span></h1>
+      <p class="subtitle">我的第一个 AI 开发的网站 · 软件工程 2601 班</p>
+    </header>
+
+    <!-- 时间卡片 -->
+    <section class="time-box">
+      <div class="label">🕐 当前北京时间</div>
+      <div class="value" id="serverTime">加载中…</div>
+      <div class="date-line" id="dateLine">—</div>
+    </section>
+
+    <!-- 功能卡片组 -->
+    <section class="grid">
+      <div class="feature">
+        <div class="feature-icon">📅</div>
+        <div class="feature-title">今天是第几天</div>
+        <div class="feature-text" id="dayCount">—</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌤️</div>
+        <div class="feature-title">今日状态</div>
+        <div class="feature-text" id="greeting">—</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">站点运行</div>
+        <div class="feature-text">在线 · 每 1 秒刷新</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🛠️</div>
+        <div class="feature-title">技术栈</div>
+        <div class="feature-text">Express + 静态页面</div>
+      </div>
+    </section>
+
+    <!-- 小工具 -->
+    <section class="tools">
+      <button class="btn" id="greetBtn" type="button">👋 打个招呼</button>
+      <button class="btn btn-ghost" id="copyBtn" type="button">📋 复制网址</button>
+      <span class="toast" id="toast" role="status"></span>
+    </section>
+
+    <footer class="footer">
+      由 Node.js 提供支持 · 数据来自 /api/time 接口 · 部署在 Vercel
+    </footer>
+  </main>
 
   <script src="/app.js"></script>
 </body>
