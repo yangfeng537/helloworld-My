@@ -1,12 +1,12 @@
 {
   "name": "hello-world",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "我的第一个AI开发的Node.js网站",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
-  "author": "My",
+  "author": "马杨",
   "license": "MIT",
   "dependencies": {
     "express": "^4.19.2"
